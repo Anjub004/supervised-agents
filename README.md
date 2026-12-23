@@ -6,6 +6,11 @@ This is the companion code for my Medium article, [When AI Agents Got Married](h
 
 The agents are rule-based. There is no LLM, API key or network call, so the results are the same on every run. The project shows a control pattern. It does not reproduce emergent behaviour or OpenAI's incident.
 
+**Try it without installing anything:**
+
+- [Interactive demo on Hugging Face](https://huggingface.co/spaces/Anju4/supervised-agents) (a JavaScript version that runs in your browser)
+- [Step-by-step notebook on Kaggle](https://www.kaggle.com/code/anju004/supervised-ai-agents-who-approved-the-wedding)
+
 ## Quick start
 
 Needs Python 3.10 or newer.
